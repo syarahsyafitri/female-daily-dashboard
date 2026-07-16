@@ -41,7 +41,7 @@ st.markdown("""
 # ── Load & Cache Data ────────────────────────────────────────
 @st.cache_data
 def load_data():
-    df = pd.read_csv("data/female_daily_reviews_final.csv", low_memory=False)
+    df = pd.read_csv("female_daily_reviews_final.csv", low_memory=False)
 
     df['recommend_label'] = df['recommend'].map({
         1: 'Merekomendasikan',
