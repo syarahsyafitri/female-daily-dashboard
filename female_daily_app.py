@@ -469,7 +469,7 @@ with tab5:
         top_buy = dff['purchase_point'].value_counts().head(12).reset_index()
         top_buy.columns = ['Tempat','Jumlah']
         fig = px.bar(top_buy, x='Jumlah', y='Tempat', orientation='h',
-                     color_discrete_sequence=['#80B3FF'],
+                     color_discrete_sequence=['#D63384'],
                      title='Top 12 Tempat Pembelian', text='Jumlah')
         fig.update_traces(texttemplate='%{text:,}', textposition='outside')
         fig.update_yaxes(autorange='reversed')
